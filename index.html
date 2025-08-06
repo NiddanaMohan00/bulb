@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>BULB</title>
+</head>
+<style>
+  
+    button{
+        padding: 8px 15px;
+        font-size: 24px;
+        border-radius: 10px;
+        background-color: rgb(74, 89, 89);
+        box-shadow: 0 0 10px black;
+        color: white;
+        transition: all 0.3s ease-in-out;
+       
+
+    }
+    button:hover{
+        box-shadow: 0 0 40px black;
+        background-color: rgb(98, 255, 0);
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+    h1{
+        font-size: 40px;
+        font-weight: 600px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-shadow: 0 0 40px red;
+    }
+    div img {
+  /* box-shadow: 10px 10px 15px rgba(238, 91, 91, 0.5); */
+  /* filter: drop-shadow(5px 5px 10px rgba(238, 144, 144, 0.5)); */
+    filter: drop-shadow(4px 4px 50px rgba(207, 79, 79, 0.5));
+    border-radius: 12px;
+}
+   
+</style>
+<body style="background: black;color: white;">
+     <center><h1 style="color: white;" id="text">DARK ROOM</h1></center>
+    <div style="display: flex; justify-content: space-evenly;align-items: center;">
+   
+    <button onclick="bulbOff()">Bulb-OFF</button>
+    <img src="bulb_off-removebg-preview.png" id="bulb" width="400px">
+    <button onclick="bulbOn()">Bulb-ON</button>
+    </div>
+    <script>
+    function bulbOn(){
+        document.getElementById("bulb").src="bulb_on-removebg-preview.png"
+        document.body.style.backgroundColor = "white"; 
+         document.getElementById("text").innerText="WHITE ROOM"
+          document.getElementById("text").style.color="black"
+        
+    }
+    function bulbOff(){
+        document.getElementById("bulb").src="bulb_off-removebg-preview.png"
+        document.body.style.backgroundColor = "black"; 
+        document.getElementById("text").innerText="DARK ROOM"
+        document.getElementById("text").style.color="white"
+    }
+</script>
+    
+</body>
+
+</html>
